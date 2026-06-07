@@ -1,0 +1,2 @@
+[console_scripts]
+motor_node = insmotor_driver.motor_node:main
