@@ -1,11 +1,11 @@
-# Single_motor — 因时微型伺服电缸控制系统
+# inspire_motor_control — 因时微型伺服电缸控制系统
 
 基于 ROS2 Jazzy 的因时 LAF50-024D 力控微型伺服电缸驱动与控制。
 
 ## 项目结构
 
 ```
-Single_motor/
+inspire_motor_control/
 ├── docs/                          # 电缸使用手册（PDF）
 ├── ros2_jazzy/                    # NUC 端 ROS2 工作空间
 │   └── src/insmotor_driver/       #   因时电缸 ROS2 驱动包（Python）
