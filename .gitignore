@@ -1,4 +1,4 @@
-#骨钻项目 全局 Git 忽略清单
+#因时单电机控制 全局 Git 忽略清单
 # ==========
 #1. 通用系统垃圾文件
 .DS_Store
@@ -6,27 +6,7 @@ Thumbs.db
 *.log
 .vscode/
 
-#2. NUC 上位机 (ROS2 Colcon 编译忽略)
-nuc_ros2/build/
-nuc_ros2/install/
-nuc_ros2/log/
-
-#3. ESP32 通信端(PlatformIO 编译忽略)
-esp32_bridge/.pio/
-esp32_bridge/.pioenvs/
-esp32_bridge/.piolibdeps/
-
-#4. STM32 底层端(Keil / STM32CubelDE 编译忽略)
-#忽略 Keil 产生的中间文件
-stm32_control/Objects/
-stm32_control/Listings/
-stm32_control/**/*.o
-stm32_control/**/*.d
-stm32_control/**/*.crf
-stm32_control/**/*.map
-stm32_control/**/*.htm
-stm32_control/**/*.Inp
-stm32_control/**/*.dep
-#忽略 STM32CubelDE产生的编译文件
-stm32_control/Debug/
-stm32_control/Release/
+#2. ROS2 Jazzy 工作空间 (Colcon 编译忽略)
+ros2_jazzy/build/
+ros2_jazzy/install/
+ros2_jazzy/log/

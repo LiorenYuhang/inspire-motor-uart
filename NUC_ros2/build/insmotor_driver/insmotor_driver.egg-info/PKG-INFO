@@ -1,7 +1,0 @@
-Metadata-Version: 2.1
-Name: insmotor-driver
-Version: 1.0.0
-Summary: INSIM LAF series micro servo electric cylinder ROS2 driver
-Maintainer: lyapunov
-Maintainer-email: lyh249bcc5c@163.com
-License: MIT

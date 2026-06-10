@@ -132,7 +132,7 @@ sudo usermod -a -G dialout $USER
 ### 3.1 进入工作空间
 
 ```bash
-cd ~/Single_motor/NUC_ros2
+cd ~/Single_motor/ros2_jazzy
 ```
 
 ### 3.2 编译 insmotor_driver 包
@@ -160,7 +160,7 @@ source install/setup.bash
 > 💡 **建议**：将以下内容添加到 `~/.bashrc` 中，每次打开终端自动加载：
 > ```bash
 > source /opt/ros/jazzy/setup.bash
-> source ~/Single_motor/NUC_ros2/install/setup.bash
+> source ~/Single_motor/ros2_jazzy/install/setup.bash
 > ```
 
 ### 3.4 验证安装
@@ -184,7 +184,7 @@ ros2 run insmotor_driver motor_node --help
 sudo chmod 666 /dev/ttyUSB0
 
 # 启动交互式节点
-source ~/Single_motor/NUC_ros2/install/setup.bash
+source ~/Single_motor/ros2_jazzy/install/setup.bash
 ros2 run insmotor_driver motor_node
 
 # 或者指定参数
@@ -616,8 +616,8 @@ motor = MotorController('/dev/ttyUSB0', baudrate=115200)
 source /opt/ros/jazzy/setup.bash
 
 # 清理旧的构建产物后重新编译
-rm -rf ~/Single_motor/NUC_ros2/build/insmotor_driver
-rm -rf ~/Single_motor/NUC_ros2/install/insmotor_driver
-cd ~/Single_motor/NUC_ros2
+rm -rf ~/Single_motor/ros2_jazzy/build/insmotor_driver
+rm -rf ~/Single_motor/ros2_jazzy/install/insmotor_driver
+cd ~/Single_motor/ros2_jazzy
 colcon build --packages-select insmotor_driver
 ```
